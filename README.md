@@ -3,7 +3,7 @@
 **Author:** Ziyou (Alex) He · B.Econ&Fin, The University of Hong Kong (HKU Business School)  
 **Interactive Portfolio:** [https://alexheziyou.com/projects](https://alexheziyou.com/projects) · **LinkedIn:** [linkedin.com/in/alexheziyou](https://www.linkedin.com/in/alexheziyou/)
 
-This public repository hosts four standalone empirical finance case studies — each delivered as an **executed Jupyter Notebook** (rendered natively on GitHub with embedded plots), a downloadable **PDF Research Report**, and compact **aggregated portfolio-level JSON data** so every notebook runs out of the box.
+This public repository hosts four standalone empirical finance case studies — each delivered as an **executed, richly annotated Jupyter Notebook** (with theoretical background, literature context, derivations, formatted tables, embedded plots, and academic references), a multi-page **working-paper PDF report** (abstract, JEL codes, KaTeX-typeset equations, booktabs tables, running headers, and references), and compact **aggregated portfolio-level JSON data** so every notebook runs out of the box.
 
 ## Case Studies
 
@@ -18,8 +18,8 @@ This public repository hosts four standalone empirical finance case studies — 
 
 ```text
 quant-case-studies/
-├── notebooks/   # Executed Jupyter Notebooks (.ipynb) with embedded charts
-├── reports/     # Editorial PDF research reports (.pdf)
+├── notebooks/   # Executed Jupyter Notebooks (.ipynb) with theory, discussion & embedded charts
+├── reports/     # Working-paper PDF reports (.pdf) with abstracts, JEL codes, KaTeX & booktabs tables
 └── data/        # Compact aggregated JSON datasets (portfolio-level only)
 ```
 
